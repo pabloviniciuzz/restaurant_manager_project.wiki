@@ -40,5 +40,10 @@ Os clientes usarão o sistema para fazer reservas de mesa, visualizar o cardápi
 * Cancelar um pedido existente
 * Visualizar o status do pedido em tempo real
 
+## Diagrama de Caso de Uso 
+
+* Feito com LucidChart.
+
+![image](https://user-images.githubusercontent.com/69400794/225149271-7b173b12-a341-42de-9a14-4dd3a385b8cc.png)
 
 
