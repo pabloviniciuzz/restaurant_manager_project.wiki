@@ -17,14 +17,38 @@ Os proprietários de restaurantes são responsáveis por gerenciar o sistema de 
 9. Gerenciar as informações dos pedidos, permitindo a visualização dos pedidos atuais e histórico de pedidos realizados.
 10. Configurar o sistema de pagamentos, permitindo a escolha de diferentes formas de pagamento e integração com sistemas de pagamento eletrônico.
 
-**Funcionários do restaurante**: Os funcionários do restaurante, como garçons e gerentes de turno, usarão o sistema para receber e confirmar reservas de mesa, registrar pedidos de clientes, gerenciar o estoque e fornecer um serviço mais eficiente aos clientes.
+## Funcionários do restaurante 
 
-**Clientes**: Os clientes usarão o sistema para fazer reservas de mesa, visualizar o cardápio, fazer pedidos e pagar suas contas. Eles também podem receber notificações de promoções e ofertas especiais.
+Os funcionários do restaurante, como garçons e gerentes de turno, usarão o sistema para receber e confirmar reservas de mesa, registrar pedidos de clientes, gerenciar o estoque e fornecer um serviço mais eficiente aos clientes.
 
-**Sistema de ponto de venda (POS)**: O sistema de gerenciamento de mesas e pedidos em restaurantes precisará se integrar com o sistema de POS existente do restaurante para registrar pagamentos e gerenciar o estoque.
+**Funcionalidades do ator**
 
-**Sistema de gerenciamento de estoque**: O sistema de gerenciamento de mesas e pedidos em restaurantes também precisará se integrar com o sistema de gerenciamento de estoque existente do restaurante para monitorar os níveis de estoque e alertar os proprietários do restaurante quando os níveis de estoque estiverem baixos.
+1. Realizar login no sistema
+2. Visualizar as mesas disponíveis
+3. Fazer a reserva de uma mesa para um cliente
+4. Registrar um pedido feito por um cliente na mesa
+5. Verificar o status dos pedidos feitos na mesa
+6. Adicionar, editar e excluir itens do menu
+7. Visualizar relatórios de pedidos e vendas
+8. Gerenciar o estoque de produtos e ingredientes
+9. Acessar o histórico de reservas e pedidos realizados na mesa
+10. Gerenciar as configurações da conta do funcionário no sistema.
 
-# Funcionalidades de cada ator no sistema
+## Clientes
 
-**Proprietário do restaurante**
+Os clientes usarão o sistema para fazer reservas de mesa, visualizar o cardápio, fazer pedidos e pagar suas contas. Eles também podem receber notificações de promoções e ofertas especiais.
+
+**Funcionalidades do ator**
+
+1. Realizar reserva de mesa
+2. Visualizar a disponibilidade de mesas em tempo real
+3. Cancelar uma reserva existente
+4. Visualizar informações sobre pedidos anteriores
+5. Fazer um novo pedido
+6. Alterar um pedido existente
+7. Cancelar um pedido existente
+8. Visualizar o status do pedido em tempo real
+9. Pagar a conta através do sistema
+10. Avaliar a experiência do cliente e fornecer feedback ao restaurante.
+
+
