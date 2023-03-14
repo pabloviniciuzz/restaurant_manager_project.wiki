@@ -23,7 +23,6 @@ Os funcionários do restaurante, como garçons e gerentes de turno, usarão o si
 * Fazer a reserva de uma mesa para um cliente
 * Registrar um pedido feito por um cliente na mesa
 * Verificar o status dos pedidos feitos na mesa
-* Adicionar, editar e excluir itens do menu
 * Acessar o histórico de reservas e pedidos realizados na mesa
 
 ## Clientes
