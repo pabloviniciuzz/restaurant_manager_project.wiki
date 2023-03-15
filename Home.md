@@ -4,5 +4,5 @@ O projeto em questão é um sistema de gerenciamento de mesas e pedidos para res
 
 ## Considerações pessoais
 
-O esforço aqui empreendido faz-se necessário para a conclusão do curso de **Desenvolvimento de Sistemas I** na **Universidade Presbiteriana Mackenzie**, ministrado pelo professor **Gustavo Scalabrini Sampaio**.
+O esforço aqui empreendido faz-se necessário para a conclusão do curso de **Desenvolvimento de Sistemas I**, do bacharelado em Sistemas de Informação, na **Universidade Presbiteriana Mackenzie**, ministrado pelo professor **Gustavo Scalabrini Sampaio**.
 
